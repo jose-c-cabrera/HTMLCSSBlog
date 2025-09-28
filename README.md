@@ -5,19 +5,15 @@ It highlights my personal background, hobbies, and travel experiences in Hondura
 
 ## 📂 Project Structure  
 
-project-folder/
-│── index.html # FrontPage (About Me)
-│── hobbies.html # Hobbies page
-│── honduras.html # Honduras travel page
-│
-│── css/
-│ ├── FrontPage.css # Styles for index.html
-│ ├── hobbies.css # Styles for hobbies.html
-│ └── honduras.css # Styles for honduras.html
-│
-│── img/ # Images used across the pages
-│
-│── README.md # Project documentation
+- `index.html` → FrontPage (About Me)  
+- `hobbies.html` → Hobbies page  
+- `honduras.html` → Honduras travel page  
+- `css/`  
+  - `FrontPage.css` → Styles for index.html  
+  - `hobbies.css` → Styles for hobbies.html  
+  - `honduras.css` → Styles for honduras.html  
+- `img/` → Images used across the pages  
+- `README.md` → Project documentation  
 
 
 ## ✨ Features  
