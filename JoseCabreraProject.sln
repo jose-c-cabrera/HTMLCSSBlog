@@ -1,0 +1,20 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}"
+	ProjectSection(SolutionItems) = preProject
+		css\FrontPage.css = css\FrontPage.css
+		FrontPage.html = FrontPage.html
+		css\hobbies.css = css\hobbies.css
+		Hobbies.html = Hobbies.html
+		css\honduras.css = css\honduras.css
+		Honduras.html = Honduras.html
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

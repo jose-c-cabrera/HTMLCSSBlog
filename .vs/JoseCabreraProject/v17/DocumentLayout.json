@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\josec\\WebClient\\ProjectHTMLCSS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|Solution Items{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|C:\\Users\\josec\\WebClient\\ProjectHTMLCSS\\css\\honduras.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|Solution Items{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|solutionrelative:css\\honduras.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|Solution Items{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|C:\\Users\\josec\\WebClient\\ProjectHTMLCSS\\css\\hobbies.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|Solution Items{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|solutionrelative:css\\hobbies.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|Solution Items{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|C:\\Users\\josec\\WebClient\\ProjectHTMLCSS\\Hobbies.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|Solution Items{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|solutionrelative:Hobbies.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|Solution Items{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|C:\\Users\\josec\\WebClient\\ProjectHTMLCSS\\FrontPage.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|Solution Items{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|solutionrelative:FrontPage.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|Solution Items{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|C:\\Users\\josec\\WebClient\\ProjectHTMLCSS\\Honduras.html||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|Solution Items{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|solutionrelative:Honduras.html||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|Solution Items{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|C:\\Users\\josec\\WebClient\\ProjectHTMLCSS\\css\\FrontPage.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|Solution Items{3BEB08D8-6412-4D7F-AFDF-5936C6FEB210}|solutionrelative:css\\FrontPage.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FrontPage.html",
+              "DocumentMoniker": "C:\\Users\\josec\\WebClient\\ProjectHTMLCSS\\FrontPage.html",
+              "RelativeDocumentMoniker": "FrontPage.html",
+              "ToolTip": "C:\\Users\\josec\\WebClient\\ProjectHTMLCSS\\FrontPage.html",
+              "RelativeToolTip": "FrontPage.html",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAQwF8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-03-26T17:50:03.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Hobbies.html",
+              "DocumentMoniker": "C:\\Users\\josec\\WebClient\\ProjectHTMLCSS\\Hobbies.html",
+              "RelativeDocumentMoniker": "Hobbies.html",
+              "ToolTip": "C:\\Users\\josec\\WebClient\\ProjectHTMLCSS\\Hobbies.html",
+              "RelativeToolTip": "Hobbies.html",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-04-02T12:22:21.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Honduras.html",
+              "DocumentMoniker": "C:\\Users\\josec\\WebClient\\ProjectHTMLCSS\\Honduras.html",
+              "RelativeDocumentMoniker": "Honduras.html",
+              "ToolTip": "C:\\Users\\josec\\WebClient\\ProjectHTMLCSS\\Honduras.html",
+              "RelativeToolTip": "Honduras.html",
+              "ViewState": "AgIAAIMAAAAAAAAAAABRwI8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001512|",
+              "WhenOpened": "2025-04-02T12:20:03.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "hobbies.css",
+              "DocumentMoniker": "C:\\Users\\josec\\WebClient\\ProjectHTMLCSS\\css\\hobbies.css",
+              "RelativeDocumentMoniker": "css\\hobbies.css",
+              "ToolTip": "C:\\Users\\josec\\WebClient\\ProjectHTMLCSS\\css\\hobbies.css",
+              "RelativeToolTip": "css\\hobbies.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-04-02T12:24:40.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "honduras.css",
+              "DocumentMoniker": "C:\\Users\\josec\\WebClient\\ProjectHTMLCSS\\css\\honduras.css",
+              "RelativeDocumentMoniker": "css\\honduras.css",
+              "ToolTip": "C:\\Users\\josec\\WebClient\\ProjectHTMLCSS\\css\\honduras.css",
+              "RelativeToolTip": "css\\honduras.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-04-02T12:24:29.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrontPage.css",
+              "DocumentMoniker": "C:\\Users\\josec\\WebClient\\ProjectHTMLCSS\\css\\FrontPage.css",
+              "RelativeDocumentMoniker": "css\\FrontPage.css",
+              "ToolTip": "C:\\Users\\josec\\WebClient\\ProjectHTMLCSS\\css\\FrontPage.css",
+              "RelativeToolTip": "css\\FrontPage.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-04-02T11:50:55.144Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

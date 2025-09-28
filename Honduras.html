@@ -1,0 +1,144 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honduras - Beautiful Destinations</title>
+    <link rel="stylesheet" href="css/honduras.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Discover Honduras</h1>
+        <p>Explore the beauty, culture, and history of this amazing country.</p>
+    </header>
+    
+    <nav>
+        <ul class="nav-menu">
+            <li><a href="FrontPage.html">Home</a></li>
+            <li><a href="hobbies.html">Hobbies</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <div class="slideshow-container">
+
+            <div class="mySlides fade">
+                <div class="numbertext">1 / 3</div>
+                <img src="img/roa.jpg" style="width:100%">
+                <div class="text">Roatán - Beach</div>
+            </div>
+
+            <div class="mySlides fade">
+                <div class="numbertext">2 / 3</div>
+                <img src="img/tgu.jpeg" style="width:100%">
+                <div class="text">Tegucigalpa - Capital</div>
+            </div>
+
+            <div class="mySlides fade">
+                <div class="numbertext">3 / 3</div>
+                <img src="img/rustico.jpg" style="width:100%">
+                <div class="text">Copan - Colonial Streets</div>
+            </div>
+
+            <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+            <a class="next" onclick="plusSlides(1)">&#10095;</a>
+        </div>
+
+        <div class="dots-container">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+        </div>
+
+        <div class="section">
+            <h2>Islas de la Bahía</h2>
+            <figure>
+                <img src="img/snorkeling.jpg" alt="Islas de la Bahía" class="place-image">
+                <figcaption>Snorkeling in Roatan's Coral Reef</figcaption>
+            </figure>
+            <p>
+                Located in the Caribbean Sea, <strong>Islas de la Bahía</strong> is a paradise known for its crystal-clear waters, coral reefs, and stunning beaches.
+                It includes <strong>Roatán, Utila, and Guanaja,</strong> where you can enjoy snorkeling, scuba diving, and breathtaking sunsets.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>Copán</h2>
+            <figure>
+                <img src="img/copan.jpeg" alt="Copán Ruinas" class="place-image">
+                <figcaption>Copan Ruinas Archeological Site</figcaption>
+            </figure>
+            <p>
+                <strong>Copán</strong> is one of the most important <strong>Mayan archaeological sites</strong>, famous for its detailed sculptures, hieroglyphic stairway, and stunning temples.
+                It's a must-visit destination for history lovers and anyone interested in the ancient Maya civilization.
+            </p>
+        </div>
+
+        <div class="section">
+            <h2>Comayagua</h2>
+            <figure>
+                <img src="img/comayagua.jpg" alt="Comayagua Cathedral" class="place-image">
+                <figcaption>Comayaguas Principal Church, Home of the Oldest Clock in America</figcaption>
+            </figure>
+            <p>
+                Known for its <strong>colonial charm</strong>, <strong>Comayagua</strong> is home to the <strong>oldest clock in the Americas</strong> and beautiful Spanish-style architecture.
+                It’s a city rich in history, with stunning churches, cobblestone streets, and a lively cultural scene.
+            </p>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2025 José Carlos Cabrera Martínez | All Rights Reserved</p>
+    </footer>
+    
+    <script>
+        var slideIndex = 1;
+        showSlides(slideIndex);
+        var timeout = setTimeout(automaticChange, 7000);
+
+        function plusSlides(n) {
+            slideIndex += n;
+            showSlides(slideIndex);
+            if (timeout !== null) {
+                clearTimeout(timeout);
+                timeout = setTimeout(automaticChange, 7000);
+            }
+        }
+
+        function currentSlide(n) {
+            slideIndex = n;
+            showSlides(slideIndex);
+            if (timeout !== null) {
+                clearTimeout(timeout);
+                timeout = setTimeout(automaticChange, 7000);
+            }
+        }
+
+        function showSlides(n) {
+            var slides = document.getElementsByClassName("mySlides");
+            var dots = document.getElementsByClassName("dot");
+            if (n > slides.length) { slideIndex = 1 }
+            if (n < 1) { slideIndex = slides.length }
+            for (var i = 0; i < slides.length; i++) {
+                slides[i].style.display = "none";
+            }
+            for (var i = 0; i < dots.length; i++) {
+                dots[i].className = dots[i].className.replace(" active", "");
+            }
+            slides[slideIndex - 1].style.display = "block";
+            dots[slideIndex - 1].className += " active";
+        }
+
+        function automaticChange() {
+            slideIndex++;
+            showSlides(slideIndex);
+            timeout = setTimeout(automaticChange, 7000);
+        }
+    </script>
+
+</body>
+</html>
